@@ -1,0 +1,15 @@
+{
+  "articles": [
+    {
+      "title": "AI changes shopping",
+      "text": "Online shopping is growing fast thanks to AI tools that help users find discounts and make smarter purchases.",
+      "url": "https://example.com"
+    },
+    {
+      "title": "Wordle becomes TV show",
+      "text": "Wordle is being adapted into a TV game show as networks look for low-cost engaging formats.",
+      "url": "https://example.com/wordle"
+    }
+  ]
+}
+
